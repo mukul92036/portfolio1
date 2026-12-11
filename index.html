@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of MD. MUKUL MIA - Front-End Web Developer specializing in clean, responsive web interfaces.">
+    <title>MD. MUKUL MIA | Front-End Web Developer</title>
+    <!-- Clean, professional typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header id="header">
+        <nav class="navbar" aria-label="Main Navigation">
+            <a href="#home" class="logo"><b>MUKUL</b><span>.</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="search-toggle" type="button" aria-expanded="false" aria-controls="search-panel" aria-label="Search website">
+                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                        <circle cx="11" cy="11" r="6.5"></circle>
+                        <path d="m16 16 4 4"></path>
+                    </svg>
+                </button>
+                <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+        <div class="search-panel" id="search-panel" hidden>
+            <div class="container search-panel-inner">
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                    <circle cx="11" cy="11" r="6.5"></circle>
+                    <path d="m16 16 4 4"></path>
+                </svg>
+                <input type="search" id="site-search" placeholder="Search portfolio..." aria-label="Search portfolio">
+                <button type="button" class="search-close" aria-label="Close search">&times;</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <h1>Hello, I'm <br><span class="name-highlight">MD. MUKUL MIA</span></h1>
+                    <p class="hero-role">I am a Web Developer</p>
+                    <p>I build clean, high-performance, and responsive websites that offer great user experiences and modern standards.</p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="https://mukul92036.github.io/Project_mukul_cv/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">Download CV</a>
+                    </div>
+                    <div class="hero-social" aria-label="Social media links">
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M14.2 8.3V6.6c0-.8.5-1 1-1h2.6V1.8h-3.6c-4 0-5 3-5 5v1.5H6.5v4.2h2.7V22h5v-9.5h3.3l.5-4.2h-3.8Z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M5.2 7.6H1.4V22h3.8V7.6ZM3.3 2A2.2 2.2 0 1 0 3.3 6.4 2.2 2.2 0 0 0 3.3 2ZM22.6 13.8c0-4.3-2.3-6.5-5.4-6.5a4.7 4.7 0 0 0-4.3 2.4V7.6H9.1V22h3.8v-7.1c0-1.9.4-3.7 2.7-3.7 2.3 0 2.3 2.1 2.3 3.8V22h3.8l.9-8.2Z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/8801797929203" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M20.5 3.5A11.8 11.8 0 0 0 1.8 17.8L.3 23l5.3-1.4A11.8 11.8 0 0 0 20.5 3.5Zm-8.4 17.2a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.2.8.8-3.1-.2-.4a9.8 9.8 0 1 1 8 4.3Zm5.4-7.3c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.2-.2.3-.8.9-1 1.1-.2.2-.4.2-.7.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.9-1.7.1-.2 0-.4 0-.6l-.9-2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1.8.3 1.5.5 2 .7.8.3 1.6.2 2.2.1.7-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.1-1.4-.1-.2-.3-.2-.6-.3Z"></path>
+                            </svg>
+                        </a>
+                        <a href="https://github.com/mukul92036" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path d="M12 1.5A10.5 10.5 0 0 0 8.7 21c.5.1.7-.2.7-.5v-2c-2.8.6-3.4-1.2-3.4-1.2-.5-1.1-1.1-1.4-1.1-1.4-.9-.6.1-.6.1-.6 1 0 1.6 1 1.6 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.7-1.4-2.2-.3-4.5-1.1-4.5-4.9 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.7 9.7 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.7.7 1 1.6 1 2.7 0 3.8-2.3 4.6-4.5 4.9.4.3.7 1 .7 2V21c0 .3.2.6.7.5A10.5 10.5 0 0 0 12 1.5Z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-wrapper">
+                        <img src="./img/Mukul.jpg" alt="MD. MUKUL MIA">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Who I Am</h2>
+                </div>
+                <div class="about-card">
+                    <p>
+                        I am a passionate web developer specializing in building modern and responsive web interfaces. With a solid foundation in HTML, CSS, and JavaScript, I focus on writing clean, well-structured code that turns ideas into functional and engaging web experiences.
+                    </p>
+                    <div class="skills-chips">
+                        <span>HTML5</span>
+                        <span>CSS3</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Web Design</span>
+                        <span>Git &amp; GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Portfolio</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+                <div class="project-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <img src="img/1.png" alt="E-commerce Website" loading="lazy">
+                        <div class="project-info">
+                            <h3>E-commerce Website</h3>
+                            <p>A fully responsive online shopping interface designed with modern UI standards.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-one/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-one" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <img src="img/2.png" alt="Personal Blog" loading="lazy">
+                        <div class="project-info">
+                            <h3>Personal Blog</h3>
+                            <p>Clean typography and balanced layout crafted for article publishing and readers.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-2/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-2" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <img src="img/bigwing.png" alt="Corporate Website" loading="lazy">
+                        <div class="project-info">
+                            <h3>Corporate Website</h3>
+                            <p>Professional business template built for corporate agencies and business ventures.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-three/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-three" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <img src="img/plant.png" alt="GreenHaven Plants" loading="lazy">
+                        <div class="project-info">
+                            <h3>GreenHaven Plants</h3>
+                            <p>An eco-friendly nursery and plant store layout with clean presentation.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-four/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-four" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card">
+                        <img src="img/boy.png" alt="Education Website" loading="lazy">
+                        <div class="project-info">
+                            <h3>Education Website</h3>
+                            <p>An interactive academic template suitable for colleges, schools, or courses.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-five/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-five" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card">
+                        <img src="img/nice.png" alt="Techdor Software Website" loading="lazy">
+                        <div class="project-info">
+                            <h3>Techdor - Software Website</h3>
+                            <p>Modern software product landing page with clear typography and structured sections.</p>
+                            <div class="project-buttons">
+                                <a href="https://mukul92036.github.io/project-six/" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-primary">Live Demo</a>
+                                <a href="https://github.com/mukul92036/project-six" target="_blank" rel="noopener noreferrer" class="btn-project btn-project-outline">View Code</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Testimonials</span>
+                    <h2 class="section-title">Client Feedback</h2>
+                </div>
+                <div class="testimonial-carousel" aria-label="Client testimonials">
+                    <div class="testimonial-grid">
+                        <!-- Testimonial 1 -->
+                        <div class="testimonial-card">
+                            <p>
+                                "Mukul delivered a clean, responsive layout on time and adjusted UI details quickly based on feedback. His coding structure is remarkably organized."
+                            </p>
+                            <div class="author">
+                                <div class="avatar"><img src="./img/sir1.jpeg" alt="Sultan Mahmud Nayan" loading="lazy"></div>
+                                <div>
+                                    <h3>Sultan Mahmud Nayan</h3>
+                                    <span>Project Collaborator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="testimonial-card">
+                            <p>
+                                "Strong attention to spacing, mobile responsiveness, and clean semantic code. He has an exceptional eye for practical, user-friendly design."
+                            </p>
+                            <div class="author">
+                                <div class="avatar"><img src="./img/ppp.jpeg" alt="Nusrat Jahan" loading="lazy"></div>
+                                <div>
+                                    <h3>Nusrat Jahan</h3>
+                                    <span>Mentor &amp; Frontend Lead</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="testimonial-card">
+                            <p>
+                                "Clear communication, speedy delivery, and reliable problem-solving. Mukul took our business website idea and brought it to life effortlessly."
+                            </p>
+                            <div class="author">
+                                <div class="avatar"><img src="./img/sir2.jpeg" alt="Sàkib Al Hàsan" loading="lazy"></div>
+                                <div>
+                                    <h3>Sàkib Al Hàsan</h3>
+                                    <span>Small Business Owner</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="testimonial-arrow testimonial-prev" type="button" aria-label="Previous testimonial">&#10094;</button>
+                    <button class="testimonial-arrow testimonial-next" type="button" aria-label="Next testimonial">&#10095;</button>
+                    <div class="testimonial-dots" role="tablist" aria-label="Choose testimonial">
+                        <button type="button" class="testimonial-dot active" aria-label="Testimonial 1" aria-selected="true"></button>
+                        <button type="button" class="testimonial-dot" aria-label="Testimonial 2" aria-selected="false"></button>
+                        <button type="button" class="testimonial-dot" aria-label="Testimonial 3" aria-selected="false"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Contact</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <p>Have a project in mind, an opportunity, or just want to connect? Feel free to reach out anytime.</p>
+                        
+                        <div class="contact-methods">
+                            <div class="contact-item">
+                                <span>Email</span>
+                                <a href="mailto:mmdmukul6@gmail.com">mmdmukul6@gmail.com</a>
+                            </div>
+                            <div class="contact-item">
+                                <span>Phone</span>
+                                <a href="tel:+8801797929203">+880 1797929203</a>
+                            </div>
+                            <div class="contact-item">
+                                <span>Location</span>
+                                <p>Dhaka, Bangladesh</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.');">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" name="message" placeholder="Write your message here..." rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="#home" class="footer-brand"><b>MUKUL</b><span>.</span></a>
+                    <p>Front-end web developer creating clean, responsive, and user-friendly digital experiences.</p>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#testimonials">Testimonials</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h3>Contact</h3>
+                    <div class="footer-contact">
+                        <a href="mailto:mmdmukul6@gmail.com">mmdmukul6@gmail.com</a>
+                        <a href="tel:+8801797929203">+880 1797929203</a>
+                        <span>Dhaka, Bangladesh</span>
+                    </div>
+                    <div class="footer-social" aria-label="Social media links">
+                        <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">f</a>
+                        <a href="https://linkedin.com/in/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+                        <a href="https://wa.me/8801797929203" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">wa</a>
+                        <a href="https://github.com/mukul92036" target="_blank" rel="noopener noreferrer" aria-label="GitHub">gh</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MD. MUKUL MIA. All rights reserved.</p>
+                <a href="#home" class="back-to-top" aria-label="Back to top">Back to Top &#8593;</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const navToggle = document.querySelector('.nav-toggle');
+        const navLinks = document.querySelector('.nav-links');
+
+        navToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('open');
+            navToggle.classList.toggle('open', isOpen);
+            navToggle.setAttribute('aria-expanded', String(isOpen));
+        });
+
+        document.querySelectorAll('.nav-links a').forEach((link) => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                navToggle.classList.remove('open');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        const sections = document.querySelectorAll('main section[id]');
+        const navItems = document.querySelectorAll('.nav-links a');
+
+        const setActiveLink = (id) => {
+            navItems.forEach((link) => {
+                link.classList.toggle('active', link.getAttribute('href') === `#${id}`);
+            });
+        };
+
+        const sectionObserver = new IntersectionObserver((entries) => {
+            const visible = entries
+                .filter((entry) => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+
+            if (visible) {
+                setActiveLink(visible.target.id);
+            }
+        }, {
+            rootMargin: '-25% 0px -55% 0px',
+            threshold: [0.1, 0.25, 0.5]
+        });
+
+        sections.forEach((section) => sectionObserver.observe(section));
+
+        const testimonialCards = [...document.querySelectorAll('.testimonial-card')];
+        const testimonialDots = [...document.querySelectorAll('.testimonial-dot')];
+        const testimonialPrev = document.querySelector('.testimonial-prev');
+        const testimonialNext = document.querySelector('.testimonial-next');
+        const testimonialCarousel = document.querySelector('.testimonial-carousel');
+        let testimonialIndex = 0;
+        let testimonialTimer;
+
+        const showTestimonial = (index) => {
+            testimonialIndex = (index + testimonialCards.length) % testimonialCards.length;
+            testimonialCards.forEach((card) => {
+                card.style.transform = `translateX(-${testimonialIndex * 100}%)`;
+            });
+            testimonialDots.forEach((dot, dotIndex) => {
+                const active = dotIndex === testimonialIndex;
+                dot.classList.toggle('active', active);
+                dot.setAttribute('aria-selected', String(active));
+            });
+        };
+
+        const startTestimonials = () => {
+            window.clearInterval(testimonialTimer);
+            testimonialTimer = window.setInterval(() => showTestimonial(testimonialIndex + 1), 5000);
+        };
+
+        testimonialPrev.addEventListener('click', () => {
+            showTestimonial(testimonialIndex - 1);
+            startTestimonials();
+        });
+
+        testimonialNext.addEventListener('click', () => {
+            showTestimonial(testimonialIndex + 1);
+            startTestimonials();
+        });
+
+        testimonialDots.forEach((dot, dotIndex) => {
+            dot.addEventListener('click', () => {
+                showTestimonial(dotIndex);
+                startTestimonials();
+            });
+        });
+
+        testimonialCarousel.addEventListener('mouseenter', () => window.clearInterval(testimonialTimer));
+        testimonialCarousel.addEventListener('mouseleave', startTestimonials);
+        testimonialCarousel.addEventListener('focusin', () => window.clearInterval(testimonialTimer));
+        testimonialCarousel.addEventListener('focusout', startTestimonials);
+
+        startTestimonials();
+
+        const searchToggle = document.querySelector('.search-toggle');
+        const searchPanel = document.querySelector('.search-panel');
+        const searchClose = document.querySelector('.search-close');
+        const searchInput = document.querySelector('#site-search');
+
+        const closeSearch = () => {
+            searchPanel.hidden = true;
+            searchToggle.setAttribute('aria-expanded', 'false');
+        };
+
+        searchToggle.addEventListener('click', () => {
+            const isOpen = searchPanel.hidden;
+            searchPanel.hidden = !isOpen;
+            searchToggle.setAttribute('aria-expanded', String(isOpen));
+            if (isOpen) {
+                window.setTimeout(() => searchInput.focus(), 50);
+            }
+        });
+
+        searchClose.addEventListener('click', closeSearch);
+
+        searchInput.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                closeSearch();
+            }
+
+            if (event.key === 'Enter') {
+                const query = searchInput.value.trim().toLowerCase();
+                if (!query) return;
+
+                const match = [...document.querySelectorAll('main section, main h1, main h2, main h3, main p')]
+                    .find((element) => element.textContent.toLowerCase().includes(query));
+
+                if (match) {
+                    match.scrollIntoView({ behavior: 'smooth', block: 'center' });
+                    closeSearch();
+                }
+            }
+        });
+    </script>
+</body>
+</html>
